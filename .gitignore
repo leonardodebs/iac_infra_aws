@@ -1,14 +1,5 @@
-# Terraform
-.terraform/
-terraform.tfstate
-terraform.tfstate.*
-crash.log
-*.tfvars
-*.backup
 
-# SSH keys (se tiver)
-*.pem
-*.key
-*.pub
-*IaC-*
-
+# lixo do sistema e do Python
+*:Zone.Identifier
+__pycache__/
+*.pyc
